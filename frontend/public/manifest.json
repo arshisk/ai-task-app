@@ -1,0 +1,8 @@
+{
+  "short_name": "AI Tasks",
+  "name": "AI Task Processing Platform",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#4361ee",
+  "background_color": "#f5f5f5"
+}
